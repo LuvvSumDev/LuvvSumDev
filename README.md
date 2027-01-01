@@ -7,6 +7,7 @@
 <br>
 
 <a href="https://discord.gg/fgbPCHEDp6"><img src="https://img.shields.io/badge/Vallure_Discord-2A1B3D?style=for-the-badge&logo=discord&logoColor=B8A3D6"></a>
+<a href="https://vallureroleplay.com"><img src="https://img.shields.io/badge/vallureroleplay.com-2A1B3D?style=for-the-badge&logoColor=B8A3D6"></a>
 <a href="https://youtube.com/@LuvvSum"><img src="https://img.shields.io/badge/YouTube-1C1424?style=for-the-badge&logo=youtube&logoColor=B8A3D6"></a>
 <a href="https://twitch.tv/luvvsum"><img src="https://img.shields.io/badge/Twitch-1C1424?style=for-the-badge&logo=twitch&logoColor=B8A3D6"></a>
 
@@ -34,7 +35,7 @@ return LuvvSum
 <tr>
 <td width="100%" valign="top">
 
-### 🌴 [Vallure Roleplay](https://discord.gg/fgbPCHEDp6)
+### 🌴 [Vallure Roleplay](https://vallureroleplay.com)
 An 18+ serious FiveM roleplay server set in a modern-day American city. No whitelist. Build a character, meet good people and help shape the city before it opens.
 
 ![](https://img.shields.io/badge/status-in_development-6B4C8A?style=flat-square&labelColor=1C1424)
