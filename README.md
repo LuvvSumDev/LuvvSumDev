@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0B10,50:2A1B3D,100:6B4C8A&height=260&section=header&text=LuvvSum&fontSize=90&fontColor=E6DEF0&animation=fadeIn&fontAlignY=42&desc=Aethra%20Studios&descSize=20&descAlignY=62&descAlign=50&stroke=B8A3D6&strokeWidth=1" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0B10,50:2A1B3D,100:6B4C8A&height=260&section=header&text=LuvvSum&fontSize=90&fontColor=E6DEF0&animation=fadeIn&fontAlignY=42&desc=Vallure%20Roleplay&descSize=20&descAlignY=62&descAlign=50&stroke=B8A3D6&strokeWidth=1" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=30&duration=3500&pause=1200&color=B8A3D6&center=true&vCenter=true&width=600&height=55&lines=founder+%40+aethra+studios;horror+games+%26+fivem+dev;if+it's+broken%2C+it+gets+unfckd">
+<img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=30&duration=3500&pause=1200&color=B8A3D6&center=true&vCenter=true&width=600&height=55&lines=founder+%2B+dev+%40+vallure+roleplay;serious+rp%2C+no+whitelist;arrive+as+nobody%2C+become+somebody">
 
 <br>
 
+<a href="https://discord.gg/fgbPCHEDp6"><img src="https://img.shields.io/badge/Vallure_Discord-2A1B3D?style=for-the-badge&logo=discord&logoColor=B8A3D6"></a>
 <a href="https://youtube.com/@LuvvSum"><img src="https://img.shields.io/badge/YouTube-1C1424?style=for-the-badge&logo=youtube&logoColor=B8A3D6"></a>
 <a href="https://twitch.tv/luvvsum"><img src="https://img.shields.io/badge/Twitch-1C1424?style=for-the-badge&logo=twitch&logoColor=B8A3D6"></a>
-<a href="https://unfckd.dev"><img src="https://img.shields.io/badge/unfckd.dev-2A1B3D?style=for-the-badge&logoColor=B8A3D6"></a>
-<a href="https://zenithfivem.dev"><img src="https://img.shields.io/badge/zenithfivem.dev-2A1B3D?style=for-the-badge&logoColor=B8A3D6"></a>
 
 <br>
 
@@ -18,12 +17,12 @@
 ```lua
 local LuvvSum = {
     name = "Damian",
-    studio = "Aethra Studios",
+    role = "Founder & Developer",
+    project = "Vallure Roleplay",
     base = "The Hague, NL",
-    builds = { "FiveM servers", "frameworks", "server tooling", "horror games" },
+    builds = { "FiveM scripts", "UI/UX", "server systems" },
     lives_in = { "ox_lib", "ox_target", "ox_inventory" },
     fluent = { "QBCore", "Qbox", "ESX", "ox_core" },
-    motto = "if it's broken, it gets unfckd",
 }
 
 return LuvvSum
@@ -33,20 +32,14 @@ return LuvvSum
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
-### ⛓️ [Unfckd](https://unfckd.dev)
-Dev tooling for FiveM and RedM server owners. Scans your resources for conflicts, missing dependencies, load-order and manifest problems, on any framework.
+### 🌴 [Vallure Roleplay](https://discord.gg/fgbPCHEDp6)
+An 18+ serious FiveM roleplay server set in a modern-day American city. No whitelist. Build a character, meet good people and help shape the city before it opens.
 
-![](https://img.shields.io/badge/status-building-6B4C8A?style=flat-square&labelColor=1C1424)
-
-</td>
-<td width="50%" valign="top">
-
-### 🕯️ [Zenith](https://github.com/Zenith-FiveM)
-Open-source FiveM roleplay framework built on the ox ecosystem. Free forever, GPL-3.0.
-
-![](https://img.shields.io/badge/status-building-6B4C8A?style=flat-square&labelColor=1C1424)
+![](https://img.shields.io/badge/status-in_development-6B4C8A?style=flat-square&labelColor=1C1424)
+![](https://img.shields.io/badge/18%2B-serious_rp-6B4C8A?style=flat-square&labelColor=1C1424)
+![](https://img.shields.io/badge/framework-qbox-6B4C8A?style=flat-square&labelColor=1C1424)
 
 </td>
 </tr>
